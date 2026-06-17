@@ -1,0 +1,48 @@
+body
+{
+    background-color: rgb(10, 20, 74);
+    margin-top: 150px;
+    text-align: center;
+}
+
+#outer
+{
+    display: flex;
+    justify-content: center;
+}
+
+#guest-h1,#home-h1
+{   height: 50px;
+    color: brown;
+    width: 100px;
+    background: rgb(12, 13, 15);
+    text-align: center;
+    margin: 0  auto;
+    padding-top: 15px;
+}
+#g-space
+{
+    margin-left: 40px;
+}
+h3{
+    color: aliceblue;
+    font-weight: bolder;
+}
+.h-btn,.g-btn{
+    margin-top: 20px;
+}
+.btn{
+    color: aliceblue;
+    background: rgb(10, 20, 74);
+    border: 1px solid rgb(133, 137, 140) ;
+    border-radius: 2px;
+}
+#reset
+{
+    margin-top: 20px;
+    color: aliceblue;
+    background: rgb(10, 20, 74);
+    border: 1px solid rgb(133, 137, 140) ;
+    border-radius: 2px;
+
+}

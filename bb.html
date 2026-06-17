@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="bb.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="outer">
+        <div id="h-space">
+             <h3>HOME</h3>
+             <h1 id="home-h1">0</h1>
+             <div class="h-btn">
+                 <button class="btn" onclick="h1()">+1</button>
+                 <button class="btn" onclick="h2()">+2</button> 
+                 <button class="btn" onclick="h3()">+3</button>
+             </div>
+        </div>
+        
+        <div id="g-space">
+             <h3 >GUEST</h3>
+             <h1 id="guest-h1">0</h1>
+             <div class="g-btn">
+                 <button class="btn" onclick="g1()">+1</button>
+                 <button class="btn" onclick="g2()">+2</button> 
+                 <button class="btn" onclick="g3()">+3</button>
+             </div>
+        </div>
+    
+    </div>
+    <button id="reset" onclick="reset()">RESET</button>
+    <script src="bb.js"></script>
+</body>
+</html>
